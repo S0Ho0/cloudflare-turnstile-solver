@@ -1,0 +1,7 @@
+services:
+  solver:
+    build: .
+    image: turnstile-solver
+    ports:
+      - "8080-8109:8080"
+    restart: unless-stopped

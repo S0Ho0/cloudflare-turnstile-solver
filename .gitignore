@@ -1,0 +1,5 @@
+/target
+api.txt
+*.log
+.env
+.DS_Store
